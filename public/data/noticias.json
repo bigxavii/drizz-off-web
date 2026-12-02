@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "titulo": "Nuevos hoodies en camino",
+    "fecha": "2026-10-28",
+    "etiqueta": "Producto",
+    "imagen": "/media/productos/hoodies/13.png",
+    "resumen": "Estamos preparando la línea de hoodies y pants. Pronto más detalles.",
+    "contenido": "La nueva línea llega con algodón de 400 GSM y el mismo corte oversized de nuestras playeras. Estaremos presentándola en el evento de lanzamiento de enero."
+  },
+  {
+    "id": 2,
+    "titulo": "Drizz Off en los gimnasios",
+    "fecha": "2026-10-15",
+    "etiqueta": "Comunidad",
+    "imagen": "/media/galeria/gl2.jpg",
+    "resumen": "Empezamos a organizar eventos y entrenamientos junto a la comunidad.",
+    "contenido": "Entrenos colectivos, pop-ups y competencias amistosas. Revisa la agenda en la sección de Eventos y reserva tu lugar desde la página."
+  },
+  {
+    "id": 3,
+    "titulo": "Ahora compras directo en la página",
+    "fecha": "2026-10-01",
+    "etiqueta": "Tienda",
+    "imagen": "/media/productos/dominate/dominate-frente.png",
+    "resumen": "Arma tu bolsa, llena tus datos de envío y confirma tu pedido sin salir del sitio.",
+    "contenido": "Inicia sesión, agrega tus prendas a la bolsa y completa el pago en el checkout. Tu pedido queda guardado en tu historial de compras dentro de tu perfil."
+  }
+]

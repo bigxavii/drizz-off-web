@@ -1,0 +1,87 @@
+{
+  "marca": {
+    "nombre": "DRIZZ OFF",
+    "eslogan": "The Underdog Brand.",
+    "logo": "/media/marca/logo.png"
+  },
+  "hero": {
+    "etiqueta": "MARCA DE ROPA PARA ENTRENAR",
+    "titulo": "DON'T JUST TRAIN, DOMINATE.",
+    "texto": "Playeras, hoodies y pants pesados, hechos en México para los que entrenan sin hacer ruido.",
+    "imagen": "/media/hero/hero.jpg.png",
+    "oscurecer": 0.45,
+    "franja": [
+      "HECHO EN MÉXICO",
+      "ALGODÓN PESADO 240 GSM",
+      "COMPRA DIRECTA EN LA PÁGINA"
+    ]
+  },
+  "beneficios": [
+    {
+      "id": 1,
+      "titulo": "ALGODÓN PESADO",
+      "texto": "Telas de 240 GSM o más, hechas para durar entrenamiento tras entrenamiento."
+    },
+    {
+      "id": 2,
+      "titulo": "HECHO EN MÉXICO",
+      "texto": "Diseñado y construido aquí, apoyando la industria local."
+    },
+    {
+      "id": 3,
+      "titulo": "COMPRA DIRECTA",
+      "texto": "Arma tu bolsa, paga y sigue tu pedido desde tu perfil."
+    },
+    {
+      "id": 4,
+      "titulo": "NACIDA EN EL GIMNASIO",
+      "texto": "Una marca real, hecha por gente que entrena y para gente que entrena."
+    }
+  ],
+  "historia": {
+    "titulo": "EL PROCESO CRUDO",
+    "imagen": "/media/historia/historia.jpg",
+    "parrafos": [
+      "Drizz Off nació lejos del glamour de las redes sociales. Nació en los gimnasios de hierro viejo, donde el sudor y la disciplina son la única moneda de cambio.",
+      "No somos una marca de moda fitness. Somos la armadura de los underdogs. De los que entrenan lloviendo, de los que se levantan a las 5 AM. Nuestro objetivo es simple: fabricar el equipo más resistente, pesado y agresivo para que domines tu entrenamiento en silencio.",
+      "Cualquiera puede entrenar. Dominar es la intención."
+    ],
+    "valores": [
+      "DISCIPLINA",
+      "RESISTENCIA",
+      "HUMILDAD"
+    ]
+  },
+  "nosotros": [
+    {
+      "id": 1,
+      "titulo": "QUIÉNES SOMOS",
+      "texto": "Drizz Off es una marca de ropa para gimnasio nacida en México. Hacemos playeras, hoodies y pants pesados, pensados para entrenar."
+    },
+    {
+      "id": 2,
+      "titulo": "NUESTRA MISIÓN",
+      "texto": "Fabricar el equipo más resistente para quienes entrenan sin hacer ruido y dominan en silencio."
+    },
+    {
+      "id": 3,
+      "titulo": "NUESTRA COMUNIDAD",
+      "texto": "Somos entrenadores, atletas y gente que se levanta temprano. Organizamos eventos y entrenos en gimnasios para conocernos."
+    }
+  ],
+  "contacto": {
+    "correo": "",
+    "horario": "Lunes a sábado, 9:00 a 19:00",
+    "ciudad": "Mérida, Yucatán",
+    "redes": {
+      "instagram": "#",
+      "tiktok": "#",
+      "facebook": "#",
+      "youtube": "#"
+    }
+  },
+  "tienda": {
+    "costoEnvio": 99,
+    "envioGratisDesde": 1500
+  }
+}

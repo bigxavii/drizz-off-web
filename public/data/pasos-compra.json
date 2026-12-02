@@ -1,0 +1,9 @@
+[
+  { "id": 1, "titulo": "Crea tu cuenta o inicia sesión", "texto": "Presiona \"Iniciar sesión\" en el menú. Sin sesión puedes ver la tienda, pero el carrito solo aparece al entrar." },
+  { "id": 2, "titulo": "Explora la tienda", "texto": "Entra a Tienda y elige una categoría: playeras, hoodies o pants." },
+  { "id": 3, "titulo": "Elige tu producto", "texto": "Da click en el producto o en \"Comprar\" para abrir su ventana con fotos y detalles." },
+  { "id": 4, "titulo": "Escoge talla, color y cantidad", "texto": "Las tallas tachadas están agotadas. Si dudas de tu talla, pregunta en el chat de ayuda." },
+  { "id": 5, "titulo": "Agrega al carrito", "texto": "Presiona \"Agregar al carrito\". Se abre tu bolsa con lo que llevas y el total." },
+  { "id": 6, "titulo": "Ir a pagar", "texto": "En la bolsa presiona \"Ir a pagar\" y llena tus datos de envío y el método de pago." },
+  { "id": 7, "titulo": "Confirma tu pedido", "texto": "Verás la pantalla de confirmación con tu número de folio. El pedido queda guardado en tu perfil." }
+]

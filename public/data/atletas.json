@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nombre": "Mario",
+    "usuario": "Mario Tello",
+    "disciplina": "Culturismo",
+    "tipo": "Culturista",
+    "foto": "/media/atletas/IMG_2855.JPG",
+    "galeria": [""],
+    "logros": ["Mr Yucatan 2024", "Mr. Sureste Jr. 2024"],
+    "historia": "Comenzo y creyo en la marca cuando apenas comenzaba y se mantuvo a flote con el equipo de trabajo de Drizz Off. Hoy en dia es un atleta patrocinado y embajador de la marca.",
+    "instagram": "@mmanuelleonn"
+  },
+  {
+    "id": 2,
+    "nombre": "Rolando",
+    "usuario": "@sk_rolandozz",
+    "disciplina": "Fitness / contenido",
+    "tipo": "Influencer",
+    "foto": "/media/atletas/_DSC7193.JPG",
+    "galeria": [],
+    "logros": ["Se consolido como uno de los mayores creadores de la comunidad fitnes en Merida"],
+    "historia": "A sus 17 años compitio en el evento regional conocido como Mr. Sureste Yucatan en la ciudad de Cancun, posteriormente se relaciono con el equipo de manera privada y ahora es un atleta oficial",
+    "instagram": "sk_rolandozz"
+  },
+  {
+    "id": 3,
+    "nombre": "Hiram Gonzalez",
+    "usuario": "@Hiramgonz",
+    "disciplina": "Powerlifting",
+    "tipo": "Patrocinado",
+    "foto": "/media/atletas/_DSC5185.JPG",
+    "galeria": [],
+    "logros": ["Competidor profesional del NPC International Record y termino con el primer lugar de la categoria -59kg a los 20 años rompiendo un record regional con un total de 385kg"],
+    "historia": "Despues de consolidarse como ganador y reconocido atleta, el equipo se puso en contacto con el y determino las posibilidades y capacidades ",
+    "instagram": "hiram_espinoza"
+  },
+  {
+    "id": 4,
+    "nombre": "Angel Garcia",
+    "usuario": "@angelgarcia",
+    "disciplina": "Culturismo clásico",
+    "tipo": "Culturista",
+    "foto": "/media/atletas/_DSC7097.JPG",
+    "galeria": [],
+    "logros": ["Desarrollo "],
+    "historia": "Historia pendiente.",
+    "instagram": "angergarcc"
+  }
+]

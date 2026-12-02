@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "playeras",
+    "nombre": "Playeras",
+    "descripcion": "Algodón pesado de 240 GSM, corte oversized.",
+    "imagen": "/media/productos/dominate/dominate-frente.png"
+  },
+  {
+    "slug": "hoodies",
+    "nombre": "Hoodies",
+    "descripcion": "400 GSM para los entrenos de madrugada.",
+    "imagen": "/media/productos/hoodies/13.png"
+  },
+  {
+    "slug": "pants",
+    "nombre": "Pants",
+    "descripcion": "Joggers cómodos para moverte sin límites.",
+    "imagen": "/media/productos/alpha/10.jpeg"
+  }
+]

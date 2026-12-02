@@ -1,0 +1,7 @@
+[
+  { "nombre": "Entrenamiento", "icono": "🏋️", "color": "#2f9e44" },
+  { "nombre": "Pop-up", "icono": "🛍️", "color": "#e8590c" },
+  { "nombre": "Competencia", "icono": "🏆", "color": "#e03131" },
+  { "nombre": "Convivencia", "icono": "🤝", "color": "#1c7ed6" },
+  { "nombre": "Lanzamiento", "icono": "🚀", "color": "#9c36b5" }
+]

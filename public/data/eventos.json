@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "nombre": "Entreno colectivo Drizz Off",
+    "tipo": "Entrenamiento",
+    "fechaInicio": "2026-11-21",
+    "fechaFin": "2026-11-21",
+    "horaInicio": "10:00",
+    "horaFin": "12:00",
+    "descripcion": "Sesión de entrenamiento en grupo con la comunidad de la marca.",
+    "importancia": "Media",
+    "lugar": "Gimnasio por confirmar, Mérida",
+    "precio": 0
+  },
+  {
+    "id": 2,
+    "nombre": "Pop-up en gimnasio",
+    "tipo": "Pop-up",
+    "fechaInicio": "2026-12-05",
+    "fechaFin": "2026-12-05",
+    "horaInicio": "16:00",
+    "horaFin": "20:00",
+    "descripcion": "Stand de la marca para probarte la ropa y llevártela el mismo día.",
+    "importancia": "Media",
+    "lugar": "Gimnasio por confirmar, Mérida",
+    "precio": 0
+  },
+  {
+    "id": 3,
+    "nombre": "Entreno de pierna con atletas",
+    "tipo": "Entrenamiento",
+    "fechaInicio": "2026-12-12",
+    "fechaFin": "2026-12-12",
+    "horaInicio": "08:00",
+    "horaFin": "10:00",
+    "descripcion": "Rutina guiada por los atletas de la marca. Cupo limitado.",
+    "importancia": "Baja",
+    "lugar": "Gimnasio por confirmar, Mérida",
+    "precio": 80
+  },
+  {
+    "id": 4,
+    "nombre": "Torneo de fuerza",
+    "tipo": "Competencia",
+    "fechaInicio": "2026-12-19",
+    "fechaFin": "2026-12-19",
+    "horaInicio": "09:00",
+    "horaFin": "15:00",
+    "descripcion": "Competencia amistosa de levantamientos con premios de la marca.",
+    "importancia": "Alta",
+    "lugar": "Por confirmar",
+    "precio": 150
+  },
+  {
+    "id": 5,
+    "nombre": "Meet up de la comunidad",
+    "tipo": "Convivencia",
+    "fechaInicio": "2027-01-16",
+    "fechaFin": "2027-01-16",
+    "horaInicio": "18:00",
+    "horaFin": "21:00",
+    "descripcion": "Convivencia para conocernos, tomarnos fotos y platicar de entrenamiento.",
+    "importancia": "Baja",
+    "lugar": "Por confirmar",
+    "precio": 0
+  },
+  {
+    "id": 6,
+    "nombre": "Lanzamiento de nuevos hoodies",
+    "tipo": "Lanzamiento",
+    "fechaInicio": "2027-01-30",
+    "fechaFin": "2027-01-31",
+    "horaInicio": "12:00",
+    "horaFin": "20:00",
+    "descripcion": "Presentación de la nueva línea de hoodies y pants.",
+    "importancia": "Alta",
+    "lugar": "Por confirmar",
+    "precio": 0
+  },
+  {
+    "id": 7,
+    "nombre": "Reto de dominadas",
+    "tipo": "Competencia",
+    "fechaInicio": "2027-02-13",
+    "fechaFin": "2027-02-13",
+    "horaInicio": "11:00",
+    "horaFin": "14:00",
+    "descripcion": "¿Cuántas dominadas aguantas? El ganador se lleva un kit completo de la marca.",
+    "importancia": "Media",
+    "lugar": "Por confirmar",
+    "precio": 100
+  }
+]

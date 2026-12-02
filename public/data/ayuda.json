@@ -1,0 +1,109 @@
+[
+  {
+    "id": 1,
+    "pregunta": "¿Cómo hago un pedido?",
+    "respuesta": "Inicia sesión, elige un producto, escoge talla, color y cantidad y presiona \"Agregar al carrito\". Luego abre tu bolsa (🛒), presiona \"Ir a pagar\", llena tus datos de envío y confirma el pago.",
+    "palabrasClave": [
+      "pedido",
+      "comprar",
+      "compra",
+      "ordenar",
+      "carrito",
+      "bolsa"
+    ]
+  },
+  {
+    "id": 2,
+    "pregunta": "¿Cómo sé cuál es mi talla?",
+    "respuesta": "Nuestras playeras son oversized. Si dudas, elige tu talla de siempre; si te gusta más ajustada, baja una talla.",
+    "palabrasClave": [
+      "talla",
+      "tallas",
+      "medida",
+      "medidas",
+      "queda",
+      "grande",
+      "chica"
+    ]
+  },
+  {
+    "id": 3,
+    "pregunta": "¿De qué material son las prendas?",
+    "respuesta": "Playeras de algodón pesado de 240 GSM y hoodies de 400 GSM, hechas en México.",
+    "palabrasClave": [
+      "material",
+      "tela",
+      "algodon",
+      "algodón",
+      "gsm",
+      "calidad"
+    ]
+  },
+  {
+    "id": 4,
+    "pregunta": "¿Cómo pago?",
+    "respuesta": "El pago se hace dentro de la página en el checkout (tarjeta, transferencia o pago contra entrega).",
+    "palabrasClave": [
+      "pago",
+      "pagar",
+      "tarjeta",
+      "transferencia",
+      "efectivo",
+      "precio"
+    ]
+  },
+  {
+    "id": 5,
+    "pregunta": "¿Cuánto cuesta el envío?",
+    "respuesta": "El envío cuesta $99 MXN y es gratis en compras desde $1,500 MXN.",
+    "palabrasClave": [
+      "envio",
+      "envío",
+      "envios",
+      "entrega",
+      "paqueteria",
+      "llega",
+      "domicilio"
+    ]
+  },
+  {
+    "id": 6,
+    "pregunta": "¿Cómo reservo un evento?",
+    "respuesta": "Entra a Eventos, abre el que te guste, elige cuántos boletos quieres y confirma la reserva. Tu asistencia queda registrada en tu perfil.",
+    "palabrasClave": [
+      "evento",
+      "eventos",
+      "reservar",
+      "reserva",
+      "boleto",
+      "boletos",
+      "asistencia"
+    ]
+  },
+  {
+    "id": 7,
+    "pregunta": "¿Dónde veo mis compras?",
+    "respuesta": "En tu perfil (botón con tu nombre arriba a la derecha) está el historial de pedidos y de boletos de eventos.",
+    "palabrasClave": [
+      "historial",
+      "mis compras",
+      "perfil",
+      "pedidos",
+      "seguimiento"
+    ]
+  },
+  {
+    "id": 8,
+    "pregunta": "¿Cómo creo una cuenta?",
+    "respuesta": "Presiona \"Iniciar sesión\" y luego \"Regístrate\". Solo necesitas tu nombre, correo y una contraseña.",
+    "palabrasClave": [
+      "cuenta",
+      "registro",
+      "registrarme",
+      "login",
+      "sesion",
+      "sesión",
+      "contraseña"
+    ]
+  }
+]

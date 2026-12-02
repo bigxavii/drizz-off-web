@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "titulo": "Drizz Off en acción",
+    "descripcion": "Video de la marca.",
+    "url": "/media/videos/hero2.mp4",
+    "miniatura": "/media/galeria/gl1.jpg"
+  },
+  {
+    "id": 2,
+    "titulo": "Publicación de la comunidad",
+    "descripcion": "Post de Instagram de la marca.",
+    "url": "https://www.instagram.com/p/DFTxoPCOpqw/",
+    "miniatura": "/media/galeria/gl2.jpg"
+  },
+  {
+    "id": 3,
+    "titulo": "Detrás de la DOMINATE",
+    "descripcion": "La playera DOMINATE en el gimnasio.",
+    "url": "https://www.instagram.com/p/DPFlvUfjDGq/",
+    "miniatura": "/media/productos/dominate/111.jpg"
+  },
+  {
+    "id": 4,
+    "titulo": "Rutina de espalda con atletas",
+    "descripcion": "Entrenamiento completo con nuestros atletas.",
+    "url": "",
+    "miniatura": "/media/galeria/gl3.jpg"
+  }
+]
