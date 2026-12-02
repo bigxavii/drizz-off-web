@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Special+Elite&display=swap');
 
 :root {
@@ -98,3 +99,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .titulo-seccion { font-size: 1.8rem; }
   .modal-caja { padding: 24px 18px; }
 }
+=======
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #ffff;
+  scroll-behavior: smooth;
+}
+>>>>>>> 5c31594eaa1d1d7ee22ccace422fda6e519a8f1d

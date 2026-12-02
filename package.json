@@ -9,12 +9,16 @@
     "preview": "vite preview"
   },
   "dependencies": {
+<<<<<<< HEAD
     "@fullcalendar/core": "^6.1.15",
     "@fullcalendar/daygrid": "^6.1.15",
     "@fullcalendar/list": "^6.1.15",
     "@fullcalendar/vue3": "^6.1.15",
     "vue": "^3.5.41",
     "vue-router": "^4.6.4"
+=======
+    "vue": "^3.5.41"
+>>>>>>> 5c31594eaa1d1d7ee22ccace422fda6e519a8f1d
   },
   "devDependencies": {
     "@types/node": "^24.13.3",
